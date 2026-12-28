@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Serevina Sherly Maulida</h1>
 <h3 align="center">Fullstack Developer</h3>
- <img src="https://raw.githubusercontent.com/pleXpt/pleXpt/snake/github-snake.svg" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/plexpt/plexpt/main/github-snake.svg" />
+</p>
 
 - 🌱 I’m currently learning **Javascript, ReactJs,Tailwind**
 
